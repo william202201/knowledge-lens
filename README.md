@@ -1,3 +1,5 @@
+**中文** | [English](README_EN.md)
+
 # Knowledge Lens
 
 一个可以逐条检查证据的本地知识库问答项目。使用 BM25 进行中英文检索，可切换到 Responses API 生成带引用的回答。
@@ -79,7 +81,7 @@ python -m knowledge_lens serve --live
 
 模型需要支持 Responses API 和 Structured Outputs。选择你的账号实际有权限的模型；密钥不要提交到 Git。在线模式会将问题及检索片段发送到 OpenAI，并可能产生费用。请求关闭服务端响应存储 `store=false`，这不等于供应商整体零保留。HTTP 失败不自动重试，避免重复费用与误执行。
 
-接口格式参考官方文档：[Responses API](https://developers.openai.com/api/docs/guides/migrate-to-responses)、[Function calling](https://developers.openai.com/api/docs/guides/function-calling)。当前交付验证包含离线运行与模拟接口契约，**没有使用真实 API Key 完成在线调用验证**。
+接口格式参考官方文档：[Responses API](https://developers.openai.com/api/docs/guides/migrate-to-responses)、[Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)。当前交付验证包含离线运行与模拟接口契约，**没有使用真实 API Key 完成在线调用验证**。
 
 ## 验证与设计
 
